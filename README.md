@@ -1,101 +1,104 @@
 <h1 align="center">👋 Hola, soy Juan Atencio</h1>
 
 <p align="center">
-QA Analyst | Automation Testing | 
+  <strong>QA Analyst | API & Test Automation | Banking & Fintech</strong>
+</p>
+
+<p align="center">
+  Cypress · Postman · Newman · SQL · JavaScript · GitHub Actions
 </p>
 
 ---
 
 ## 🚀 Sobre mí
 
-Soy **QA Analyst** con experiencia en testing manual y automatizado
+Soy **QA Analyst con más de 2 años de experiencia** en pruebas manuales y automatizadas, con experiencia en proyectos bancarios y soluciones antifraude.
 
-Me especializo en:
+Trabajo en:
 
-✔ Testing End-to-End  
-✔ Automatización de pruebas  
-✔ Testing de APIs  
-✔ Validación de datos con SQL  
-✔ Metodologías ágiles (Scrum)  
+- Pruebas funcionales, de integración y regresión.
+- Diseño y documentación de casos de prueba.
+- Testing de APIs y validación de respuestas.
+- Validación de datos mediante SQL.
+- Automatización con Cypress y Postman/Newman.
+- Seguimiento de incidencias y trabajo con equipos ágiles.
 
-Actualmente estoy fortaleciendo mis habilidades en **QA Automation**.
+Actualmente estoy fortaleciendo mis conocimientos de programación y automatización para avanzar hacia un perfil de **QA Automation Engineer / SDET**.
 
 ---
 
-## 🧰 Tecnologías y Herramientas
+## 🧰 Tecnologías y herramientas
 
 ![Cypress](https://img.shields.io/badge/-Cypress-17202C?style=for-the-badge&logo=cypress)
 ![Postman](https://img.shields.io/badge/-Postman-F76935?style=for-the-badge&logo=postman)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python)
-![SQL](https://img.shields.io/badge/-SQL-003B57?style=for-the-badge&logo=postgresql)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git)
+![Newman](https://img.shields.io/badge/-Newman-FF6C37?style=for-the-badge&logo=postman)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Jira](https://img.shields.io/badge/-Jira-0052CC?style=for-the-badge&logo=jira)
 
 ---
 
-## 🧪 Proyectos Destacados
+## 🧪 Proyectos destacados
 
-### 🔹 QA Automation – Cypress (Banking Demo)
-Automatización de pruebas end-to-end sobre aplicación bancaria simulada.
+### 🔹 [Fintech API Testing — Postman & Newman](https://github.com/JuanJAtencio/fintech-api-testing-postman)
 
-✔ Login  
-✔ Transferencias  
-✔ Validaciones UI  
-✔ Flujo completo de usuario  
+Suite automatizada de pruebas de API para un flujo fintech simulado.
 
-👉 Repo:  
-https://github.com/JuanJAtencio/cypress-parabank
+- Autenticación y manejo de token.
+- Escenarios positivos y negativos.
+- Validaciones de códigos HTTP, contratos y datos.
+- 6 requests y 16 assertions automatizadas.
+- Mock API local para ejecuciones determinísticas.
+- Reportes HTML con Newman.
+- Integración continua con GitHub Actions.
 
----
+[![API Tests](https://github.com/JuanJAtencio/fintech-api-testing-postman/actions/workflows/api-tests.yml/badge.svg)](https://github.com/JuanJAtencio/fintech-api-testing-postman/actions/workflows/api-tests.yml)
 
-### 🔹 Sistema de Gestión de Productos – Python
-Aplicación CRUD en Python para gestión de productos.
+### 🔹 [QA Automation — Cypress ParaBank](https://github.com/JuanJAtencio/cypress-parabank)
 
-✔ Crear productos  
-✔ Editar  
-✔ Eliminar  
-✔ Buscar por ID  
+Automatización end-to-end sobre una aplicación bancaria de demostración.
 
-👉 Repo:  
-https://github.com/JuanJAtencio/sistema-gestion-productos
+- Flujos de autenticación.
+- Interacciones y validaciones de interfaz.
+- Organización de pruebas con Cypress.
+- Ejecución reproducible desde la terminal.
 
----
+### 🔹 [Sistema de Gestión de Productos — Python](https://github.com/JuanJAtencio/sistema-gestion-productos)
 
-### 🔹 Fintech API Testing (En progreso)
-Proyecto de testing de APIs financieras con Postman y Newman.
+Aplicación CRUD para practicar lógica de programación y gestión de productos.
 
-✔ Autenticación  
-✔ Transferencias  
-✔ Validación de respuestas  
-✔ Tests automatizados  
+- Crear, editar y eliminar productos.
+- Búsqueda por identificador.
+- Organización de operaciones básicas en Python.
 
 ---
 
 ## 📊 Estadísticas
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=JuanJAtencio&show_icons=true&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=JuanJAtencio&show_icons=true&theme=tokyonight" alt="Estadísticas de GitHub"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanJAtencio&layout=compact&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanJAtencio&layout=compact&theme=tokyonight" alt="Lenguajes más utilizados"/>
 </p>
 
 ---
 
-## 🎯 Objetivo Profesional
+## 🎯 Objetivo profesional
 
-Desarrollarme como **QA Automation Engineer** en proyectos fintech o bancarios, aportando calidad, confiabilidad y automatización eficiente en productos financieros.
+Continuar desarrollándome como **QA Automation Engineer / SDET**, especialmente en proyectos bancarios o fintech, combinando experiencia funcional, testing de APIs, validaciones SQL y automatización.
 
 ---
 
 ## 📫 Contacto
 
-📧 Email: Atenciojuan@live.com 
-💼 LinkedIn: https://www.linkedin.com/in/juan-atencio-a1610a149/
+- 📧 **Email:** [Atenciojuan@live.com](mailto:Atenciojuan@live.com)
+- 💼 **LinkedIn:** [Juan Atencio](https://www.linkedin.com/in/juan-atencio-a1610a149/)
 
 ---
 
-⭐ Siempre abierto a oportunidades y colaboración en proyectos QA.
-
+⭐ Abierto a oportunidades y colaboración en proyectos de calidad y automatización.
