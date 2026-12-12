@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="218" viewBox="0 0 1080 218">
+<title>Juan José Atencio | QA Analyst | Banking and Fintech</title>
+<rect width="1080" height="218" rx="18" fill="#0b1e32"/>
+<g font-family="Arial, sans-serif">
+<text x="48" y="54" fill="#64e6c7" font-size="18" font-weight="bold" letter-spacing="4">BANKING &amp; FINTECH</text>
+<text x="45" y="123" fill="#f5faff" font-size="60" font-weight="bold">Juan José Atencio</text>
+<text x="48" y="172" fill="#cedcec" font-size="27">QA Analyst  ·  API &amp; Test Automation</text>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M702 65h126l44 44h133M702 153h126l44-44" stroke="#385775" stroke-width="3"/>
+<path d="M702 65h126l44 44h82" stroke="#64e6c7" stroke-width="4"/>
+<g fill="#0b1e32" stroke="#64e6c7" stroke-width="4"><circle cx="702" cy="65" r="9"/><circle cx="872" cy="109" r="9"/><circle cx="974" cy="109" r="37"/></g>
+<circle cx="702" cy="153" r="9" stroke="#6488aa" stroke-width="4"/>
+<path d="m957 110 12 12 22-26" stroke="#64e6c7" stroke-width="6"/>
+</g></svg>

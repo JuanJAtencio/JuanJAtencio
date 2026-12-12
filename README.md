@@ -1,111 +1,36 @@
-<h1 align="center">👋 Hola, soy Juan Atencio</h1>
+![Juan José Atencio — QA Analyst specializing in banking, fintech and test automation](https://raw.githubusercontent.com/JuanJAtencio/JuanJAtencio/main/assets/qa-header.svg)
 
-<p align="center">
-  <strong>QA Analyst | API & Test Automation | Banking & Fintech</strong>
-</p>
+**Buenos Aires, Argentina** · [LinkedIn](https://www.linkedin.com/in/juan-atencio-a1610a149/) · [Email](mailto:Atenciojuan@live.com) · Open to QA Analyst and QA Automation roles
 
-<p align="center">
-  Cypress · Postman · Newman · SQL · JavaScript · GitHub Actions
-</p>
+I have **2+ years of experience** testing ATM software and fraud prevention systems. I design functional, integration and regression tests, investigate issues and use SQL Server to check transaction records.
 
----
+## Featured automation projects
 
-## 🚀 Sobre mí
+### [Bank transfers in ParaBank](https://github.com/JuanJAtencio/cypress-parabank)  [![Cypress E2E](https://github.com/JuanJAtencio/cypress-parabank/actions/workflows/cypress-tests.yml/badge.svg?branch=main)](https://github.com/JuanJAtencio/cypress-parabank/actions/workflows/cypress-tests.yml)
 
-Soy **QA Analyst con más de 2 años de experiencia** en pruebas manuales y automatizadas, con experiencia en proyectos bancarios y soluciones antifraude.
+**5 end-to-end tests** · Cypress · JavaScript · GitHub Actions
 
-Trabajo en:
+Does the browser send the amount and account IDs the customer selected? I use `cy.intercept()` to compare the transfer request with the form and check the server response. The suite also covers registration and valid and invalid sign-ins on a public banking demo.
 
-- Pruebas funcionales, de integración y regresión.
-- Diseño y documentación de casos de prueba.
-- Testing de APIs y validación de respuestas.
-- Validación de datos mediante SQL.
-- Automatización con Cypress y Postman/Newman.
-- Seguimiento de incidencias y trabajo con equipos ágiles.
+[Test strategy](https://github.com/JuanJAtencio/cypress-parabank/blob/main/docs/test-strategy.md) · [Transfer test](https://github.com/JuanJAtencio/cypress-parabank/blob/main/cypress/e2e/transfer.cy.js) · [Passing run · 5 tests](https://github.com/JuanJAtencio/cypress-parabank/actions/runs/49006743064)
 
-Actualmente estoy fortaleciendo mis conocimientos de programación y automatización para avanzar hacia un perfil de **QA Automation Engineer / SDET**.
+### [Fintech API testing](https://github.com/JuanJAtencio/fintech-api-testing-postman)  [![Newman API](https://github.com/JuanJAtencio/fintech-api-testing-postman/actions/workflows/api-tests.yml/badge.svg?branch=main)](https://github.com/JuanJAtencio/fintech-api-testing-postman/actions/workflows/api-tests.yml)
 
----
+**7 requests · 18 assertions** · Postman · Newman · Node.js
 
-## 🧰 Tecnologías y herramientas
+I built a local mock API to test sign-in and transaction history with repeatable data. The collection checks that requests without a token are rejected, user profiles exclude passwords and each movement belongs to the requested user. It also validates credit and debit amounts in Argentine pesos.
 
-![Cypress](https://img.shields.io/badge/-Cypress-17202C?style=for-the-badge&logo=cypress)
-![Postman](https://img.shields.io/badge/-Postman-F76935?style=for-the-badge&logo=postman)
-![Newman](https://img.shields.io/badge/-Newman-FF6C37?style=for-the-badge&logo=postman)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/-SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Jira](https://img.shields.io/badge/-Jira-0052CC?style=for-the-badge&logo=jira)
+[Test strategy](https://github.com/JuanJAtencio/fintech-api-testing-postman/blob/main/docs/test-strategy.md) · [Postman collection](https://github.com/JuanJAtencio/fintech-api-testing-postman/blob/main/collections/fintech-api.postman_collection.json) · [Passing run · 18 assertions](https://github.com/JuanJAtencio/fintech-api-testing-postman/actions/runs/49006673547)
 
----
+## Tools and experience
 
-Estoy aprendiendo TypeScript para ampliar mis pruebas automatizadas.
+| Area | Tools and practices |
+| --- | --- |
+| Functional QA | Risk-based test design, regression testing, defect reporting, ServiceNow, ALM |
+| Data and APIs | SQL Server, Postman, Newman, Bruno |
+| Web automation | Cypress, JavaScript, Page Object Model, fixtures |
+| Continuous integration | Git, GitHub Actions, JUnit and HTML reports |
 
-## 🧪 Proyectos destacados
+**Currently learning** TypeScript and Playwright for browser automation.
 
-### 🔹 [Fintech API Testing — Postman & Newman](https://github.com/JuanJAtencio/fintech-api-testing-postman)
-
-Suite automatizada de pruebas de API para un flujo fintech simulado.
-
-- Autenticación y consulta de movimientos en pesos con token Bearer.
-- Escenarios positivos y negativos.
-- Validaciones de códigos HTTP, contratos y datos.
-- 7 solicitudes y 18 validaciones automatizadas.
-- Mock API local para ejecuciones determinísticas.
-- Reportes HTML con Newman.
-- Integración continua con GitHub Actions.
-
-[![API Tests](https://github.com/JuanJAtencio/fintech-api-testing-postman/actions/workflows/api-tests.yml/badge.svg)](https://github.com/JuanJAtencio/fintech-api-testing-postman/actions/workflows/api-tests.yml)
-
-### 🔹 [QA Automation — Cypress ParaBank](https://github.com/JuanJAtencio/cypress-parabank)
-
-Automatización end-to-end sobre una aplicación bancaria de demostración.
-
-- Flujos de autenticación.
-- Interacciones y validaciones de interfaz.
-- Registro de clientes y transferencias entre cuentas distintas.
-- Validación del importe, las cuentas y el estado HTTP con `cy.intercept()`.
-- Page Object Model, fixtures y datos dinámicos.
-- GitHub Actions con reportes JUnit y capturas ante fallos.
-
-[Ver estrategia de pruebas](https://github.com/JuanJAtencio/cypress-parabank/blob/main/docs/test-strategy.md)
-
-[![Cypress E2E Tests](https://github.com/JuanJAtencio/cypress-parabank/actions/workflows/cypress-tests.yml/badge.svg)](https://github.com/JuanJAtencio/cypress-parabank/actions/workflows/cypress-tests.yml)
-
-### 🔹 [Sistema de Gestión de Productos — Python](https://github.com/JuanJAtencio/sistema-gestion-productos)
-
-Aplicación CRUD para practicar lógica de programación y gestión de productos.
-
-- Crear, editar y eliminar productos.
-- Búsqueda por identificador.
-- Organización de operaciones básicas en Python.
-
----
-
-## 📊 Estadísticas
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JuanJAtencio&show_icons=true&theme=tokyonight" alt="Estadísticas de GitHub"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanJAtencio&layout=compact&theme=tokyonight" alt="Lenguajes más utilizados"/>
-</p>
-
----
-
-## 🎯 Objetivo profesional
-
-Continuar desarrollándome como **QA Automation Engineer / SDET**, especialmente en proyectos bancarios o fintech, combinando experiencia funcional, testing de APIs, validaciones SQL y automatización.
-
----
-
-## 📫 Contacto
-
-- 📧 **Email:** [Atenciojuan@live.com](mailto:Atenciojuan@live.com)
-- 💼 **LinkedIn:** [Juan Atencio](https://www.linkedin.com/in/juan-atencio-a1610a149/)
-
----
-
-⭐ Abierto a oportunidades y colaboración en proyectos de calidad y automatización.
+**Additional project** · [Python inventory manager](https://github.com/JuanJAtencio/sistema-gestion-productos) — a command-line app for managing products and flagging low stock.
