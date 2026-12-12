@@ -33,7 +33,6 @@ Actualmente estoy fortaleciendo mis conocimientos de programación y automatizac
 ![Postman](https://img.shields.io/badge/-Postman-F76935?style=for-the-badge&logo=postman)
 ![Newman](https://img.shields.io/badge/-Newman-FF6C37?style=for-the-badge&logo=postman)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -41,16 +40,18 @@ Actualmente estoy fortaleciendo mis conocimientos de programación y automatizac
 
 ---
 
+Estoy aprendiendo TypeScript para ampliar mis pruebas automatizadas.
+
 ## 🧪 Proyectos destacados
 
 ### 🔹 [Fintech API Testing — Postman & Newman](https://github.com/JuanJAtencio/fintech-api-testing-postman)
 
 Suite automatizada de pruebas de API para un flujo fintech simulado.
 
-- Autenticación y manejo de token.
+- Autenticación y consulta de movimientos en pesos con token Bearer.
 - Escenarios positivos y negativos.
 - Validaciones de códigos HTTP, contratos y datos.
-- 6 requests y 16 assertions automatizadas.
+- 7 solicitudes y 18 validaciones automatizadas.
 - Mock API local para ejecuciones determinísticas.
 - Reportes HTML con Newman.
 - Integración continua con GitHub Actions.
@@ -63,8 +64,14 @@ Automatización end-to-end sobre una aplicación bancaria de demostración.
 
 - Flujos de autenticación.
 - Interacciones y validaciones de interfaz.
-- Organización de pruebas con Cypress.
-- Ejecución reproducible desde la terminal.
+- Registro de clientes y transferencias entre cuentas distintas.
+- Validación del importe, las cuentas y el estado HTTP con `cy.intercept()`.
+- Page Object Model, fixtures y datos dinámicos.
+- GitHub Actions con reportes JUnit y capturas ante fallos.
+
+[Ver estrategia de pruebas](https://github.com/JuanJAtencio/cypress-parabank/blob/main/docs/test-strategy.md)
+
+[![Cypress E2E Tests](https://github.com/JuanJAtencio/cypress-parabank/actions/workflows/cypress-tests.yml/badge.svg)](https://github.com/JuanJAtencio/cypress-parabank/actions/workflows/cypress-tests.yml)
 
 ### 🔹 [Sistema de Gestión de Productos — Python](https://github.com/JuanJAtencio/sistema-gestion-productos)
 
